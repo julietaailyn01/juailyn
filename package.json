@@ -1,33 +1,33 @@
 {
-  "name": "julietaailyn-portfolio",
-  "version": "0.1.0",
-  "private": true,
+  "name": "portfolio-profesional",
+  "version": "1.0.0",
+  "description": "Bilingual professional software engineering portfolio",
   "scripts": {
+    "test": "playwright test",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests"
   },
+  "author": "Julieta Ailyn Mosquera",
   "dependencies": {
-    "@chakra-ui/react": "^2.8.2",
-    "@emotion/react": "^11.13.0",
-    "@emotion/styled": "^11.13.0",
-    "@fontsource/cormorant-garamond": "^5.0.14",
-    "@fontsource/courier-prime": "^5.0.21",
-    "@fontsource/ibm-plex-mono": "^5.0.14",
-    "emailjs-com": "^3.2.0",
-    "framer-motion": "^11.3.24",
-    "next": "14.2.5",
-    "react": "^18",
-    "react-dom": "^18",
-    "react-icons": "^5.3.0",
-    "react-intersection-observer": "^9.13.0",
-    "react-intl": "^6.6.8"
+    "@fontsource-variable/geist": "5.3.1",
+    "next": "16.5.3",
+    "next-intl": "4.17.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "@types/react": "^18",
-    "@types/react-dom": "^18",
-    "typescript": "^5"
-  }
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "prettier": "3.10.3",
+    "typescript": "5.9.3"
+  },
+  "private": true
 }
