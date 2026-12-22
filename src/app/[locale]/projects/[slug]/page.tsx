@@ -64,6 +64,20 @@ export default async function Project({
       </p>
       {clara ? (
         <>
+          <div className="actions">
+            <a
+              className="button primary"
+              href="https://github.com/julietaailyn01/clara-agentic-ai"
+            >
+              GitHub ↗
+            </a>
+            <a
+              className="button secondary"
+              href="https://github.com/julietaailyn01/clara-agentic-ai/actions/runs/51121479009"
+            >
+              GitHub Actions ↗
+            </a>
+          </div>
           <div className="videoFrame">
             <video
               key={locale}

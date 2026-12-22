@@ -55,7 +55,7 @@
     "gallery": "Galería de la interfaz",
     "screenshot": "Captura real de Clara",
     "limits": "Alcance y limitaciones",
-    "limitsCopy": "El modo demo usa inferencia simulada. La inferencia real requiere Ollama, modelos instalados y configuración local. Las integraciones externas y la generación multimedia por GPU requieren validación adicional. Repositorio privado pendiente de aprobación.",
+    "limitsCopy": "El modo demo usa inferencia simulada. La inferencia real requiere Ollama, modelos instalados y configuración local. Las integraciones externas y la generación multimedia por GPU requieren validación adicional. El repositorio público incluye únicamente datos de demostración y código sanitizado.",
     "studio": "Desarrollo de productos digitales",
     "studioCopy": "El estudio presenta servicios de desarrollo móvil, web, comercio electrónico, software a medida e IA. Su producto propio Conjura Artemora, una app de tarot, ciclo lunar y diario personal, figura como próximo lanzamiento.",
     "website": "Visitar Ailyn Labs",
